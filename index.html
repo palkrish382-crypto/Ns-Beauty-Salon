@@ -120,6 +120,19 @@ background-image:var(--tl),var(--tr),var(--tl),radial-gradient(circle at 85% 20%
 background-size:auto 88%,auto 62%,auto 48%,auto;background-position:2% 100%,98% 100%,70% 100%,0 0}
 #book .wrap{position:relative}
 
+.ctaband{position:relative;overflow:hidden;text-align:center;padding:72px 0;background:radial-gradient(circle at 20% 0%,#fff3c4,transparent 45%),linear-gradient(135deg,#f7d56b 0%,#f2c14e 45%,#d99a1e 100%)}
+.ctaband .wrap{position:relative;z-index:1}
+.ctaband h2{background-image:none;-webkit-text-fill-color:#2a0d08;color:#2a0d08;font-weight:900}
+.ctaband .ck{margin:0 0 10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:#8f1a1a}
+.ctaband .sub{color:#3b1a10;margin-bottom:28px;font-weight:500}
+.cbtn{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn.k{background:#120604;color:#f2c14e;box-shadow:0 10px 24px -10px #000}
+.ctaband .btn{padding:15px 30px;font-size:16px}
+.cnote{margin:22px 0 0;font-size:14px;color:#5a2a14;font-weight:500}
+.cs{position:absolute;color:#8f1a1a;opacity:.35;font-size:22px}.cs.a{left:7%;top:20%}.cs.b{right:9%;top:28%;font-size:30px}.cs.c{left:16%;bottom:14%;font-size:16px}
+.pulse{animation:pl 2.4s ease-in-out infinite}
+@keyframes pl{0%,100%{box-shadow:0 10px 24px -10px #8f1a1a,0 0 0 0 #d62f2f66}50%{box-shadow:0 10px 24px -10px #8f1a1a,0 0 0 12px #d62f2f00}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}}
 </style>
 </head>
 <body>
@@ -142,6 +155,13 @@ background-size:auto 88%,auto 62%,auto 48%,auto;background-position:2% 100%,98% 
 <div class="tabs" role="tablist" id="tabs"></div><div class="menu" id="menu"></div>
 </div></section>
 
+<section class="ctaband" id="cta"><span class="cs a">✦</span><span class="cs b">✦</span><span class="cs c">✦</span><div class="wrap">
+<p class="ck">Your glow-up starts here</p>
+<h2>Ready to Look and Feel Your Best?</h2>
+<p class="sub">Call us now or book your appointment online. We will confirm your slot on WhatsApp.</p>
+<div class="cbtn"><a class="btn k" href="tel:+919372367688">📞 Call Now</a><a class="btn pulse" href="#book">📅 Book Appointment</a></div>
+<p class="cnote">Kandivali West, Mumbai · Home service available</p>
+</div></section>
 <section class="why" id="why"><div class="wrap">
 <h2>Pamper yourself at NS Beauty Salon</h2><p class="sub">Beauty, care and confidence in every visit.</p>
 <div class="grid">
